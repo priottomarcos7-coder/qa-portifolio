@@ -52,6 +52,21 @@ Hands-on end-to-end automation project for a demo online store, with positive an
 
 [View the project and execution instructions](https://github.com/priottomarcos7-coder/cypress-swag-labs)
 
+## E2E Project — Playwright + GitHub Actions
+
+End-to-end test automation project for the Automation Exercise demo application, built with Playwright and JavaScript. The suite contains **24 test scenarios** covering navigation, product search, authentication, registration, cart flows, reviews, and other application features.
+
+**Technologies:** Playwright, JavaScript, Node.js, Page Object Model (POM), GitHub Actions, and HTML Report.
+
+**Project highlights:**
+- 24 automated scenarios, including positive and negative flows
+- Test organization using the Page Object Model
+- Continuous execution through GitHub Actions on pushes and pull requests
+- Automated execution on Chromium
+- HTML report generated and stored as an artifact for 30 days
+
+[View the Playwright project and test details](https://github.com/priottomarcos7-coder/playwright-automation-tests)
+
 ## BDD Project — Cypress + Cucumber
 
 End-to-end automation project with six Gherkin scenarios covering direct access to Cucumber documentation, navigation after page reload, and responsive checks at mobile and desktop viewport sizes.
@@ -100,6 +115,12 @@ End-to-end automation project for a web application, focused on validating funct
 **Skills:** web automation, functional testing, end-to-end testing, and validation of critical flows.
 
 [View the project](https://github.com/priottomarcos7-coder/hub-de-leitura-teste-ui-task)
+
+### E2E Automation with Playwright
+
+Web automation project with 24 scenarios, JavaScript, and Playwright, structured with the Page Object Model and integrated with GitHub Actions for continuous execution.
+
+[View the project](https://github.com/priottomarcos7-coder/playwright-automation-tests)
 
 ## 3. Advanced UI Testing and BDD
 
@@ -235,6 +256,7 @@ The goal was to use AI as a **support tool**, while keeping human analysis and v
 
 ### Automation
 - Cypress
+- Playwright
 - JavaScript
 - Jest
 - Cucumber/Gherkin
@@ -290,7 +312,7 @@ Degree completed.
 
 # Main Technologies
 
-**JavaScript • Cypress • Jest • Cucumber/Gherkin • Appium • WebdriverIO • Postman • SQL • MongoDB • Docker • Jenkins • GitHub Actions • K6 • JMeter • Git • GitHub • DevTools • Lighthouse • WAVE • AI**
+**JavaScript • Cypress • Playwright • Jest • Cucumber/Gherkin • Appium • WebdriverIO • Postman • SQL • MongoDB • Docker • Jenkins • GitHub Actions • K6 • JMeter • Git • GitHub • DevTools • Lighthouse • WAVE • AI**
 
 ---
 
