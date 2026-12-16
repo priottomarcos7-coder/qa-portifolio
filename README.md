@@ -60,6 +60,21 @@ Projeto prático de automação end-to-end de uma loja virtual de demonstração
 
 👉 [Acessar o repositório do projeto e as instruções de execução](https://github.com/priottomarcos7-coder/cypress-swag-labs)
 
+## Projeto E2E — Playwright + GitHub Actions
+
+Projeto de automação end-to-end para a aplicação de demonstração Automation Exercise, desenvolvido com Playwright e JavaScript. A suíte reúne **24 cenários de teste** que cobrem navegação, pesquisa de produtos, autenticação, cadastro, carrinho, avaliações e outros fluxos da aplicação.
+
+**Tecnologias:** Playwright, JavaScript, Node.js, Page Object Model (POM), GitHub Actions e HTML Report.
+
+**O que o projeto demonstra:**
+- 24 cenários automatizados, incluindo fluxos positivos e negativos
+- Organização da automação com Page Object Model
+- Execução contínua pelo GitHub Actions em push e pull requests
+- Execução automatizada no Chromium
+- Geração e armazenamento do relatório HTML como artefato por 30 dias
+
+👉 [Acessar o projeto Playwright e consultar os testes](https://github.com/priottomarcos7-coder/playwright-automation-tests)
+
 ## Projeto BDD — Cypress + Cucumber
 
 Projeto de automação end-to-end com seis cenários escritos em Gherkin, cobrindo acesso direto à documentação do Cucumber, navegação após atualização e verificações responsivas em resoluções mobile e desktop.
@@ -117,6 +132,12 @@ Projeto de automação end-to-end de uma aplicação web, com foco na validaçã
 - Validação de fluxos críticos
 
 👉 [Acessar o projeto](https://github.com/priottomarcos7-coder/hub-de-leitura-teste-ui-task)
+
+### Automação E2E com Playwright
+
+Projeto de automação web com 24 cenários, JavaScript e Playwright, estruturado com Page Object Model e integrado ao GitHub Actions para execução contínua.
+
+👉 [Acessar o projeto](https://github.com/priottomarcos7-coder/playwright-automation-tests)
 
 ---
 
@@ -298,6 +319,7 @@ A proposta foi utilizar a IA como **ferramenta de apoio**, mantendo a análise e
 
 ### Automação
 - Cypress
+- Playwright
 - JavaScript
 - Jest
 - Cucumber/Gherkin
@@ -353,7 +375,7 @@ Busquei desenvolver não apenas conhecimento técnico, mas também capacidade de
 
 # Tecnologias principais
 
-**JavaScript • Cypress • Jest • Cucumber/Gherkin • Appium • WebdriverIO • Postman • SQL • MongoDB • Docker • Jenkins • GitHub Actions • K6 • JMeter • Git • GitHub • DevTools • Lighthouse • WAVE • IA**
+**JavaScript • Cypress • Playwright • Jest • Cucumber/Gherkin • Appium • WebdriverIO • Postman • SQL • MongoDB • Docker • Jenkins • GitHub Actions • K6 • JMeter • Git • GitHub • DevTools • Lighthouse • WAVE • IA**
 
 ---
 
